@@ -1,0 +1,19 @@
+# Ignora o ambiente virtual do Python
+venv/
+
+# Ignora o arquivo com as credenciais e segredos
+.env
+
+# IGNORA QUALQUER ARQUIVO DE CHAVE PRIVADA SSH
+# Isso é o mais importante!
+*.key
+
+# Ignora os arquivos de estado e logs baixados
+*.log
+
+# Ignora arquivos de configuração do VSCode (opcional)
+.vscode/
+
+# Ignora arquivos de cache do Python
+__pycache__/
+*.pyc
